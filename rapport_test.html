@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Rapport Tests TbibTech</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Segoe UI',sans-serif;background:#f1f5f9;color:#1e293b}
+  header{background:linear-gradient(135deg,#0ea5e9,#0369a1);color:#fff;padding:32px 40px}
+  header h1{font-size:26px;margin-bottom:6px}
+  header p{opacity:.85;font-size:13px}
+  .cards{display:flex;gap:16px;padding:28px 40px;flex-wrap:wrap}
+  .card{background:#fff;border-radius:14px;padding:20px 28px;flex:1;min-width:130px;
+         box-shadow:0 2px 10px rgba(0,0,0,.07);text-align:center}
+  .card .val{font-size:40px;font-weight:700;line-height:1}
+  .card .lab{font-size:12px;color:#64748b;margin-top:6px;text-transform:uppercase;letter-spacing:.5px}
+  .score-wrap{padding:0 40px 10px;text-align:center}
+  .score-label{font-size:22px;font-weight:700;color:#22c55e;margin-bottom:8px}
+  .bar{height:12px;background:#e2e8f0;border-radius:6px;margin-bottom:24px}
+  .bar-fill{height:100%;border-radius:6px;background:#22c55e;width:90%}
+  table{width:calc(100% - 80px);margin:0 40px 40px;border-collapse:collapse;
+         background:#fff;border-radius:14px;overflow:hidden;
+         box-shadow:0 2px 10px rgba(0,0,0,.07)}
+  th{background:#0ea5e9;color:#fff;padding:13px 16px;text-align:left;font-size:13px}
+  td{padding:12px 16px;font-size:13px;border-bottom:1px solid #f1f5f9;vertical-align:middle}
+  tr:last-child td{border-bottom:none}
+  tr:hover td{background:#f8fafc}
+  a{color:#0ea5e9;text-decoration:none}
+  footer{text-align:center;padding:24px;color:#94a3b8;font-size:12px}
+</style>
+</head>
+<body>
+<header>
+  <h1>🦷 Rapport de Tests Automatisés — TbibTech</h1>
+  <p>Généré le 28/02/2026 à 12:15:56 &nbsp;|&nbsp; Site : https://baldiweb.xyz/rendez-vous</p>
+</header>
+<div class="cards">
+  <div class="card"><div class="val" style="color:#1e293b">22</div><div class="lab">Total</div></div>
+  <div class="card"><div class="val" style="color:#22c55e">20</div><div class="lab">✅ Réussis</div></div>
+  <div class="card"><div class="val" style="color:#ef4444">1</div><div class="lab">❌ Échecs</div></div>
+  <div class="card"><div class="val" style="color:#f59e0b">1</div><div class="lab">⚠️ Warnings</div></div>
+  <div class="card"><div class="val" style="color:#22c55e">90%</div><div class="lab">Score</div></div>
+</div>
+<div class="score-wrap">
+  <div class="score-label">Score global : 90 / 100</div>
+  <div class="bar"><div class="bar-fill"></div></div>
+</div>
+<table>
+  <thead><tr><th>#</th><th>Test</th><th>Statut</th><th>Durée</th><th>Détails</th></tr></thead>
+  <tbody>
+        <tr>
+          <td>1</td><td>Page rendez-vous accessible (HTTP)</td>
+          <td><span style="background:#22c55e;color:#fff;padding:3px 12px;
+              border-radius:20px;font-size:12px">✅ PASS</span></td>
+          <td style="white-space:nowrap">841 ms</td>
+          <td>HTTP 200 ✓</td>
+        </tr>
+        <tr>
+          <td>2</td><td>Chargement page complet (Selenium)</td>
+          <td><span style="background:#22c55e;color:#fff;padding:3px 12px;
+              border-radius:20px;font-size:12px">✅ PASS</span></td>
+          <td style="white-space:nowrap">2767 ms</td>
+          <td>Rapide ✓</td>
+        </tr>
+        <tr>
+          <td>3</td><td>Titre de page correct</td>
+          <td><span style="background:#22c55e;color:#fff;padding:3px 12px;
+              border-radius:20px;font-size:12px">✅ PASS</span></td>
+          <td style="white-space:nowrap">0 ms</td>
+          <td>Prendre Rendez-vous - TbibTech</td>
+        </tr>
+        <tr>
+          <td>4</td><td>Blocage soumission formulaire vide</td>
+          <td><span style="background:#22c55e;color:#fff;padding:3px 12px;
+              border-radius:20px;font-size:12px">✅ PASS</span></td>
+          <td style="white-space:nowrap">2096 ms</td>
+          <td>Formulaire bloqué correctement ✓ &nbsp;<a href="screenshots\form_vide_1772277178.png" target="_blank">📷</a></td>
+        </tr>
+        <tr>
+          <td>5</td><td>Champ 'Nom' obligatoire</td>
+          <td><span style="background:#22c55e;color:#fff;padding:3px 12px;
+              border-radius:20px;font-size:12px">✅ PASS</span></td>
+          <td style="white-space:nowrap">0 ms</td>
+          <td>Bloqué sans nom ✓</td>
+        </tr>
+        <tr>
+          <td>6</td><td>Champ 'Téléphone' obligatoire</td>
+          <td><span style="background:#22c55e;color:#fff;padding:3px 12px;
+              border-radius:20px;font-size:12px">✅ PASS</span></td>
+          <td style="white-space:nowrap">0 ms</td>
+          <td>Bloqué sans téléphone ✓</td>
+        </tr>
+        <tr>
+          <td>7</td><td>Validation format email</td>
+          <td><span style="background:#22c55e;color:#fff;padding:3px 12px;
+              border-radius:20px;font-size:12px">✅ PASS</span></td>
+          <td style="white-space:nowrap">0 ms</td>
+          <td>Email invalide rejeté ✓</td>
+        </tr>
+        <tr>
+          <td>8</td><td>Soumission formulaire valide complet</td>
+          <td><span style="background:#22c55e;color:#fff;padding:3px 12px;
+              border-radius:20px;font-size:12px">✅ PASS</span></td>
+          <td style="white-space:nowrap">14106 ms</td>
+          <td>URL après: https://baldiweb.xyz/rendez-vous &nbsp;<a href="screenshots\form_valide_1772277239.png" target="_blank">📷</a></td>
+        </tr>
+        <tr>
+          <td>9</td><td>Champ présent: Nom complet</td>
+          <td><span style="background:#22c55e;color:#fff;padding:3px 12px;
+              border-radius:20px;font-size:12px">✅ PASS</span></td>
+          <td style="white-space:nowrap">0 ms</td>
+          <td>Trouvé ✓</td>
+        </tr>
+        <tr>
+          <td>10</td><td>Champ présent: Téléphone</td>
+          <td><span style="background:#ef4444;color:#fff;padding:3px 12px;
+              border-radius:20px;font-size:12px">❌ FAIL</span></td>
+          <td style="white-space:nowrap">0 ms</td>
+          <td>ABSENT !</td>
+        </tr>
+        <tr>
+          <td>11</td><td>Champ présent: Email</td>
+          <td><span style="background:#22c55e;color:#fff;padding:3px 12px;
+              border-radius:20px;font-size:12px">✅ PASS</span></td>
+          <td style="white-space:nowrap">0 ms</td>
+          <td>Trouvé ✓</td>
+        </tr>
+        <tr>
+          <td>12</td><td>Champ présent: Date de naissance</td>
+          <td><span style="background:#22c55e;color:#fff;padding:3px 12px;
+              border-radius:20px;font-size:12px">✅ PASS</span></td>
+          <td style="white-space:nowrap">0 ms</td>
+          <td>Trouvé ✓</td>
+        </tr>
+        <tr>
+          <td>13</td><td>Champ présent: Sexe</td>
+          <td><span style="background:#22c55e;color:#fff;padding:3px 12px;
+              border-radius:20px;font-size:12px">✅ PASS</span></td>
+          <td style="white-space:nowrap">0 ms</td>
+          <td>Trouvé ✓</td>
+        </tr>
+        <tr>
+          <td>14</td><td>Champ présent: Service</td>
+          <td><span style="background:#22c55e;color:#fff;padding:3px 12px;
+              border-radius:20px;font-size:12px">✅ PASS</span></td>
+          <td style="white-space:nowrap">0 ms</td>
+          <td>Trouvé ✓</td>
+        </tr>
+        <tr>
+          <td>15</td><td>Champ présent: Date RDV</td>
+          <td><span style="background:#22c55e;color:#fff;padding:3px 12px;
+              border-radius:20px;font-size:12px">✅ PASS</span></td>
+          <td style="white-space:nowrap">0 ms</td>
+          <td>Trouvé ✓</td>
+        </tr>
+        <tr>
+          <td>16</td><td>Champ présent: Shift</td>
+          <td><span style="background:#22c55e;color:#fff;padding:3px 12px;
+              border-radius:20px;font-size:12px">✅ PASS</span></td>
+          <td style="white-space:nowrap">0 ms</td>
+          <td>Trouvé ✓</td>
+        </tr>
+        <tr>
+          <td>17</td><td>Champ présent: Message</td>
+          <td><span style="background:#22c55e;color:#fff;padding:3px 12px;
+              border-radius:20px;font-size:12px">✅ PASS</span></td>
+          <td style="white-space:nowrap">0 ms</td>
+          <td>Trouvé ✓</td>
+        </tr>
+        <tr>
+          <td>18</td><td>Rendu Desktop 1920x1080</td>
+          <td><span style="background:#22c55e;color:#fff;padding:3px 12px;
+              border-radius:20px;font-size:12px">✅ PASS</span></td>
+          <td style="white-space:nowrap">2799 ms</td>
+          <td>Formulaire visible en 1920x1080 ✓ &nbsp;<a href="screenshots\visual_1920x1080_1772277247.png" target="_blank">📷</a></td>
+        </tr>
+        <tr>
+          <td>19</td><td>Rendu Tablet  768x1024</td>
+          <td><span style="background:#22c55e;color:#fff;padding:3px 12px;
+              border-radius:20px;font-size:12px">✅ PASS</span></td>
+          <td style="white-space:nowrap">2526 ms</td>
+          <td>Formulaire visible en 768x1024 ✓ &nbsp;<a href="screenshots\visual_768x1024_1772277253.png" target="_blank">📷</a></td>
+        </tr>
+        <tr>
+          <td>20</td><td>Rendu Mobile  375x812</td>
+          <td><span style="background:#22c55e;color:#fff;padding:3px 12px;
+              border-radius:20px;font-size:12px">✅ PASS</span></td>
+          <td style="white-space:nowrap">2584 ms</td>
+          <td>Formulaire visible en 375x812 ✓ &nbsp;<a href="screenshots\visual_375x812_1772277259.png" target="_blank">📷</a></td>
+        </tr>
+        <tr>
+          <td>21</td><td>Performance: 10 RDV en 95s</td>
+          <td><span style="background:#f59e0b;color:#fff;padding:3px 12px;
+              border-radius:20px;font-size:12px">⚠️ WARN</span></td>
+          <td style="white-space:nowrap">95012 ms</td>
+          <td>6.3 RDV/min (objectif: 10/min)</td>
+        </tr>
+        <tr>
+          <td>22</td><td>Taux de succès des RDV</td>
+          <td><span style="background:#22c55e;color:#fff;padding:3px 12px;
+              border-radius:20px;font-size:12px">✅ PASS</span></td>
+          <td style="white-space:nowrap">18522 ms</td>
+          <td>10/10 (100%)</td>
+        </tr></tbody>
+</table>
+<footer>TbibTech Automated Test Suite v2.0 — Python / Selenium</footer>
+</body>
+</html>
